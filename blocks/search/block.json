@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "webspeaker/search",
+	"title": "WebSpeaker Search",
+	"category": "widgets",
+	"icon": "search",
+	"description": "Shows the WebSpeaker AI search bar, for example in the site header.",
+	"keywords": [ "search", "ai", "chatbot" ],
+	"textdomain": "webspeaker",
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "file:./editor.js"
+}
